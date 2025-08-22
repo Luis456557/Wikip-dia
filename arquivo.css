@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(to bottom right, #1e1e2f, #000000)
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, {
+  color: #d6b41b; 
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+p {
+ color: #f0f0ed;
+ font-family: Arial, Helvetica, sans-serif;
+ line-height: 1.6;
+}
+
+strong {
+  color:#d6b41b
+}
+
+li {
+ color:#d6d6a7;
+ font-family: Arial, Helvetica, sans-serif;
+ line-height: 1.6;
+}
+
+h3, h4 {
+ color: #ebebd7;
+ font-family: Arial, Helvetica, sans-serif;
+ line-height: 1.6; 
+}
+
+.container {
+  display: flex;
+  align-items: center; /* Alinha imagem e texto no meio verticalmente */
+  gap: 15px; /* Espaço entre imagem e texto */
+}
+
+.imagem {
+  width: 100px; /* tamanho da imagem */
+  height: auto; /* mantém proporção */
+  border-radius: 8px; /* opcional, deixa bordas arredondadas */
+}
+
+nav {
+  background: #333; /* fundo escuro */
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none; /* tira as bolinhas */
+  display: flex; /* coloca os itens lado a lado */
+  justify-content: center; /* centraliza */
+  gap: 20px; /* espaço entre os links */
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white; /* cor do texto */
+  text-decoration: none; /* tira o sublinhado */
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f0c040; /* cor diferente quando passa o mouse */
+}
+
+
